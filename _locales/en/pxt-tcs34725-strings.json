@@ -1,0 +1,10 @@
+{
+  "tcs34725|block": "Color Sensor",
+  "tcs34725.init|block": "init TCS34725 color sensor I2C address 0x29",
+  "tcs34725.readColor|block": "read TCS34725 color sensor %channel %gammaMode",
+  "tcs34725.ColorChannel.Red|block": "Red",
+  "tcs34725.ColorChannel.Green|block": "Green",
+  "tcs34725.ColorChannel.Blue|block": "Blue",
+  "tcs34725.GammaMode.Gamma|block": "with GAMMA",
+  "tcs34725.GammaMode.NoGamma|block": "no GAMMA"
+}

@@ -1,0 +1,28 @@
+﻿{
+    "name":  "pxt-tcs34725",
+    "version":  "0.0.4",
+    "description":  "TCS34725/TCS3400 颜色传感器（移植自 DFRobot_TCS 库），积木参照 Mind+ 颜色识别传感器。",
+    "public":  false,
+    "license":  "MIT",
+    "dependencies":  {
+                         "core":  "*"
+                     },
+    "files":  [
+                  "TCS34725.ts",
+                  "_locales/zh-cn/pxt-tcs34725-strings.json",
+                  "_locales/en/pxt-tcs34725-strings.json",
+                  "test.ts",
+                  "README.md"
+              ],
+    "testFiles":  [
+                      "test.ts"
+                  ],
+    "targetVersions":  {
+                           "target":  "8.0.16",
+                           "targetId":  "microbit"
+                       },
+    "supportedTargets":  [
+                             "microbit"
+                         ],
+    "preferredEditor":  "tsprj"
+}
